@@ -83,6 +83,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     coordinator = TuyaEVChargerDataUpdateCoordinator(
         hass=hass,
         client=client,
+        entry=entry,
         update_interval=timedelta(seconds=_scan_interval_seconds(entry)),
     )
 
