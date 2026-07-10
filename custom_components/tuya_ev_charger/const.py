@@ -46,6 +46,7 @@ CONF_CHARGER_PROFILE = "charger_profile"
 CONF_CHARGER_PROFILE_JSON = "charger_profile_json"
 CONF_DEVICE_ID = "device_id"
 CONF_LOCAL_KEY = "local_key"
+CONF_MAC = "mac"
 CONF_PROTOCOL_VERSION = "protocol_version"
 CONF_SCAN_INTERVAL = "scan_interval"
 
